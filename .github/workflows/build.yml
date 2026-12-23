@@ -21,7 +21,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip ChecklistAndroid-CloudBuild.zip
+        run: unzip -o ChecklistAndroid-Project.zip
 
       - name: Build APK
         run: cd ChecklistAndroid && gradle :app:assembleDebug
